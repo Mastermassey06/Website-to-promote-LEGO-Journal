@@ -1,0 +1,14 @@
+<?php
+http_response_code(404);
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>404 - Page Not Found</title>
+</head>
+<body>
+  <h1>404</h1>
+  <p>Page not found.</p>
+</body>
+</html>
